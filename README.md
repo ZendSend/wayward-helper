@@ -1,14 +1,25 @@
-WAYWARD HELPER
-==============
-The helper for Wayward's mods on your PC: Workflows (your ComfyUI workflows, Model library, This PC), Packs, Saves,
-Picture Review, and starting ComfyUI and the image server. No Node.js and no .bat file needed.
+# Wayward Helper
 
-1. Put WaywardHelper next to the game's index.html (the folder with the mods folder in it).
-2. Open it. This PC opens in your browser. That's it.
-   - Windows says "Windows protected your PC" the first time: More info > Run anyway.
-   - Mac says it can't check the app the first time: right-click it > Open.
-3. To have it start by itself: This PC > Status > Start with this computer.
-   After it has run once, the game's Start the helper button starts it too.
+An unofficial community PC companion for Wayward's mods. It runs the PC-side helper for Workflows (your ComfyUI workflows, Model library and This PC), Packs, Saves, Picture Review, and starting ComfyUI and the game's image server.
 
-It runs the helper in mods\wayward-workflows\helper, so updating the mods updates the helper.
-It only listens on this computer (127.0.0.1:8790).
+## Get the complete package
+
+For a new install on Windows, Mac or Linux, use the matching **Wayward Guidepost + Helper** bundle from the [latest release](https://github.com/ZendSend/wayward-helper/releases/latest). It includes the mods and the matching desktop app.
+
+1. Extract the complete bundle into the game's folder (the folder with `index.html` and `mods`).
+2. Open `WaywardHelper`. This PC opens in your browser.
+3. In This PC > Status, turn on **Start with this computer** if you want it to start when you sign in.
+
+Already have the mods? The latest release also has app-only downloads for each desktop system. Put the app next to the game's `index.html`, then open it.
+
+- Windows: if SmartScreen appears, choose **More info > Run anyway** the first time.
+- Mac: right-click the app and choose **Open** the first time.
+- Linux: make the app executable if needed, then open it.
+
+It runs the helper from `mods/wayward-workflows/helper`, so updating the mods updates the helper too. It listens only on this computer (`127.0.0.1:8790)).
+
+## Phones and tablets
+
+The Helper app is for Windows, Mac and Linux; it is not an Android app. The game mods themselves run in the game's browser. Mod Hub, Prompts, Image Variants and Bug Report work on phones/tablets. Features that need ComfyUI, start PC programs, or read/write PC files need the Helper on the computer that has those files.
+
+For the mods-only download and mobile install steps, see [Wayward Guidepost](https://wayward-guidepost.pages.dev/get-mods).
