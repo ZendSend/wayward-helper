@@ -1,4 +1,4 @@
-# Wayward Helper
+# Wayward PC Helper
 
 An unofficial community PC companion for Wayward's mods. It runs the PC-side helper for Workflows (your ComfyUI workflows, Model library and This PC), Packs, Saves, Picture Review, and starting ComfyUI and the game's image server.
 
@@ -16,7 +16,7 @@ Already have the mods? The latest release also has app-only downloads for each d
 - Mac: right-click the app and choose **Open** the first time.
 - Linux: make the app executable if needed, then open it.
 
-It runs the helper from `mods/wayward-workflows/helper`, so updating the mods updates the helper too. It listens only on this computer (`127.0.0.1:8790)).
+It runs the helper from `mods/wayward-workflows/helper`, so updating the mods updates the helper too. It listens only on this computer (`127.0.0.1:8790`).
 
 ## Phones and tablets
 
