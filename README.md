@@ -23,3 +23,21 @@ It runs the helper from `mods/wayward-workflows/helper`, so updating the mods up
 The Helper app is for Windows, Mac and Linux; it is not an Android app. The game mods themselves run in the game's browser. Mod Hub, Prompts, Image Variants and Bug Report work on phones/tablets. Features that need ComfyUI, start PC programs, or read/write PC files need the Helper on the computer that has those files.
 
 For the mods-only download and mobile install steps, see [Wayward Guidepost](https://wayward-guidepost.pages.dev/get-mods).
+
+## AI handoff (any AI can pick up the work)
+
+If one AI's limit runs out, open any other (Claude Code, Codex, Cursor, Gemini CLI, Copilot, ChatGPT…) in this repo and paste:
+
+```
+Read AGENTS.md in this repo first and follow it. Then: <your task>
+```
+
+Where the instructions are (GitGud is the main copy):
+
+| Repo | Instructions |
+|---|---|
+| Guidepost site and mods (private) | https://gitgud.io/ExTendZone/wayward-guidepost/-/blob/main/AGENTS.md |
+| Wayward PC Helper downloads | https://gitgud.io/ExTendZone/wayward-helper/-/blob/main/AGENTS.md |
+| Crowd pack kit | https://gitgud.io/ExTendZone/wayward-crowd-kit/-/blob/main/AGENTS.md |
+
+`CLAUDE.md`, `GEMINI.md` and `.github/copilot-instructions.md` only point to `AGENTS.md`. Codex and Cursor read `AGENTS.md` by themselves.
