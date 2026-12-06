@@ -4,7 +4,7 @@ An unofficial community PC companion for Wayward's mods. It runs the PC-side hel
 
 ## Get the complete package
 
-For a new install on Windows, Mac or Linux, use the matching **Wayward Guidepost + Helper** bundle from the [latest release](https://github.com/ZendSend/wayward-helper/releases/latest). It includes the mods and the matching desktop app.
+For a new install on Windows, Mac or Linux, use the matching **Wayward Guidepost + Helper** bundle from the [latest release](https://gitgud.io/ExTendZone/wayward-helper/-/releases/permalink/latest). It includes the mods and the matching desktop app.
 
 1. Extract the complete bundle into the game's folder (the folder with `index.html` and `mods`).
 2. Open `WaywardHelper`. This PC opens in your browser.
