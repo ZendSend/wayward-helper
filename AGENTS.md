@@ -59,7 +59,7 @@ A merge to `main` changes the public page as soon as the sync copies it to GitGu
 
 ## GitGud and GitHub (sync)
 
-- **Sync with GitGud** (`.github/workflows/sync-gitgud.yml` running `.github/sync-gitgud.sh`) runs after every GitHub push and every 6 hours (for changes made on GitGud). It copies branches and tags both ways, fast-forward only.
+- **Sync with GitGud** (`.github/workflows/sync-gitgud.yml` running `.github/sync-gitgud.sh`) runs after every GitHub push and once a day at 10:17 UTC (for changes made on GitGud). It copies branches and tags both ways, fast-forward only.
 - Same branch changed on both sides: **GitGud wins**, and GitHub's version is kept as `github-conflict/<branch>-<time>`. Nothing is lost, but check for those branches if your change seems to vanish.
 - Delete branches on GitHub (the delete reaches GitGud). A branch deleted only on GitGud comes back. Tags are never deleted.
 - Secrets, in each GitHub repo under Settings › Secrets and variables › Actions (the owner adds them; you never see or print the values):
